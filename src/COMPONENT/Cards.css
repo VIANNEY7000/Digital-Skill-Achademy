@@ -1,0 +1,93 @@
+.cards{
+    background-color: rgba(144, 238, 144, 0.225);
+    padding: 50px 0px;
+
+    h1{
+        font-size: 48px;
+        font-weight: 800;
+        text-align: center;
+        padding-bottom: 20px;
+        color: darkgreen;
+
+    }
+
+    p{
+        text-align:center ;
+        font-size: 18px;
+        padding-bottom: 60px;
+    }
+}
+
+.card-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+
+}
+
+.card-box{
+    background-color: white;
+    padding: 20px 30px;
+    margin-right: 10px;
+    height: 60vh;
+    border-top: 5px solid rgba(0, 128, 0, 0.425);
+    border-radius: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+
+    h2{
+        padding: 20px 0px;
+        color: darkgreen;
+        font-size: 20px;
+    }
+
+
+    li{
+        text-align: left;
+        padding-bottom: 15px;
+        font-size: 15px;
+    }
+   
+}
+
+.ic{
+    color: darkgreen;
+    background-color: rgba(4, 167, 4, 0.189);
+    padding: 15px;
+    border-radius: 50%;
+}
+
+.card-box Button{
+    background-color: rgba(3, 181, 3, 0.86);
+    color: white;
+    padding: 6px 20px;
+    border-radius: 20px;
+}
+
+.card-box Button:hover{
+    background-color: darkgreen;
+}
+
+
+@media (max-width:600px){
+    .cards{
+        h1{
+            font-size: 28px;
+            font-weight: 600;
+        }
+        p{
+            font-size: 16px;
+            padding-bottom: 20px;
+        }
+    }
+
+    .card-box{
+        height: 47vh ;
+    }
+
+      .card-box Button{
+        font-size: 12px;
+        justify-content: flex-end;
+      }
+}

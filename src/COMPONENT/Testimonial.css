@@ -1,0 +1,154 @@
+.testimonial{
+    padding-top: 80px;
+    background-color: rgba(222, 184, 135, 0.69);
+    height: 135vh;
+    text-align: center;
+    h1{
+        text-align: center;
+        font-size: 34px;
+        color: darkgreen;
+    }
+}
+
+.test-box{
+    background-color: white;
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.256);
+    border-radius: 20px;
+    width: 43%;
+    padding: 10px;
+    margin: 50px 400px;
+    text-align: center;
+    height: 57vh;
+    color: green;
+    
+    video{
+        border-radius: 20px;
+        width: 650px;
+    }
+}
+
+.big-button{
+   border-left: 5px rgb(21, 244, 21) solid;
+   padding-left: 80px;
+   padding-bottom: 10px;
+   
+}
+
+.big-button:hover{
+    font-size: 16.1px;
+    box-shadow:  5px 5px 5px 5px rgba(0, 0, 0, 0.036);
+    border-radius: 7px;
+    transition: 0.9s ease-in-out;
+}
+
+.big-button Button:hover{
+    font-size: 14.4px;
+    transition: 0.5s ease-in-out;
+}
+
+.green-box{
+    background-color:rgb(54, 162, 101);
+    margin-left: 280px;
+    text-align: left;
+    border-radius: 20px;
+    padding:  80px;
+    box-shadow: 4px 4px  4px  rgba(0, 0, 0, 0.292);
+    height: 25vh;
+    width: 50%;
+    h1{
+        padding-bottom: 60px;
+        color: darkgreen;
+        font-size: 25px;
+    }
+
+    h3{
+        color: white;
+        padding-bottom: 3px;
+    }
+
+     p{
+        padding-bottom: 10px;
+        padding-left: 30px;
+        color: rgb(0, 70, 0);
+    }
+    
+}
+
+.green-box Button{
+    padding: 7px;
+    color: rgb(90, 245, 90);
+    border: 0.5px rgb(89, 242, 89) solid;
+    border-radius: 7px;
+
+   
+}
+
+
+.green-box .big-button span{
+    color: tomato;
+}
+
+@media (max-width:900px){
+    .testimonial{
+        h1{
+            font-size: 30px;
+        }
+    }
+
+    .test-box{
+        width: 80%;
+        margin-left: 70px;
+
+        video{
+            width: 600px;
+            height: 50vh;
+            border-radius: 20px;
+        }
+    }
+
+    .green-box{
+        padding-top: 40px;
+        margin-left: 45px;
+        width: 70%;
+        height: 30vh;
+    }
+
+}
+
+@media (max-width:600px){
+        .testimonial{
+            height: 90vh;
+            padding-top: 40px;
+            h1{
+                font-size: 23px;
+            }
+        }
+
+        .test-box{
+            width: 80%;
+            margin-left: 30px;
+            height: 26vh;
+            font-size: 13px;
+            video{
+                height: 20vh;
+                width: 330px;
+            }
+        }
+
+        .green-box{
+            width: 80%;
+            padding: 20px;
+            margin-left: 20px;
+            height: 35vh;
+            p{
+                padding: 15px 0px;
+            }
+            button{
+                font-size: 11px;
+            }
+        }
+
+        .big-button{
+            padding-left: 30px;
+        }
+}

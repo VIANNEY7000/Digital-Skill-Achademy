@@ -1,0 +1,113 @@
+
+* {
+  font-family: "Montserrat", sans-serif;
+}
+
+.navbar .logo{
+  img{
+    width: 140px;
+  }
+}
+
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.navbar ul{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  list-style: none;
+  font-weight: 600;
+  color: rgb(3, 90, 3);
+  Button{
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    font-weight: 600;
+  }
+
+}
+
+.navbar ul li{
+  padding: 7px 15px;
+  border-radius: 10px;
+}
+
+.navbar ul li:hover{
+  background-color: rgba(0, 128, 0, 0.045);
+}
+
+
+.hambugger{
+  display: none;
+}
+
+.ham-menue.show{
+  /* display: flex; */
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.ham-menue{
+
+  padding: 10px;
+  border-radius: 10px;
+  background-color: white;
+  top: 9%;
+  right: 0;
+  gap: 20px;
+  height: 30vh;
+  width:170px;
+  position: fixed;
+  box-shadow: 4px 4px 4px 4px rgba(0, 128, 0, 0.222);
+  opacity: 0;
+  pointer-events:none;
+  z-index: 20002;
+  display: flex;
+   display: block;
+   
+  ul{
+    display: block;
+    /* padding-top: 4px; */
+    
+  }
+
+  li{
+    font-size: 14px;
+    /* padding: 20px 0px; */
+  
+  }
+
+}
+
+@media (max-width:900px) {
+    .menue{
+        display: none;
+    }
+
+    .hambugger{
+      display: block;
+      border-radius: 10px;
+    }
+
+    .ham-menue{
+      height: 24vh;
+       Button{
+        font-size: 11px;
+      
+       }
+     
+
+      li{
+        display: block;
+        color: green;
+      }
+    }
+   
+
+} 
+

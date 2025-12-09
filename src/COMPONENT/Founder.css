@@ -1,0 +1,78 @@
+
+.founder{
+    height: 75vh;
+    background-color:  rgba(1, 49, 1, 0.955);
+    img{
+        width: 250px;
+        border-radius: 50%;
+        border: 4px solid rgb(5, 198, 5);
+    }
+    
+    h1{
+        color: white;
+        font-size: 27px;
+        padding: 60px 0px;
+        text-align: center;
+        
+    }
+    
+}
+
+.founder-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+   
+
+
+    h3{
+        color: rgba(3, 206, 3, 0.637);
+    }
+
+p{
+    color: white;
+    word-spacing: 5px;
+    font-size: 13px;
+    
+}
+Button{
+    background-color: rgba(2, 153, 2, 0.973);
+    color: white;
+    font-size: 11px;
+    padding: 6px 30px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+}
+
+.founder-container .about-founder{
+    width: 39%;
+    text-align: center;
+    p{
+        text-align: left;
+        padding: 16px 0px;
+        line-height: 20px;
+    }
+}
+
+.about-founder Button:hover{
+    background-color: darkgreen;
+}
+
+@media (max-width:900px){
+    .founder{
+        height: 110vh;
+    }
+
+    .founder-container{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .founder-container .about-founder{
+        width: 90%;
+    }
+}
+
